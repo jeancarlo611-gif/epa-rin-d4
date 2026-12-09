@@ -1,0 +1,11 @@
+{
+  "source": "https://www.epa.gov/fuels-registration-reporting-and-compliance-help/rin-trades-and-price-information",
+  "method": "Qlik JSON-RPC GetHyperCubeData",
+  "checked_at_utc": "2026-12-09T20:15:02.201705+00:00",
+  "count": 3210,
+  "first_week": "2010-07-05",
+  "last_week": "2026-10-19",
+  "sha256": "f5ed303e208d5878239af82444c1ae425c4563d1eebb5df58e0c8a5ba041c86a",
+  "new_keys": 3210,
+  "revised_prices": 0
+}
